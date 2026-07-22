@@ -1,0 +1,9 @@
+Hey! Thanks for testing out my game!
+
+Here’s how to get it working:
+First, extract the ZIP
+2. Next open the link in the install.txt file (you can see this in the folder once you extract the file) and download the "LOVE" app version for your PC.
+2. Then, search for "LOVE" in your Start Menu and open the file location.
+3. When you find the shortcut or executable (EXE) file for LOVE, drag the entire game folder (not just the contents) into the shortcut or EXE file.
+
+It should work now!
